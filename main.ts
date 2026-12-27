@@ -1,1 +1,1 @@
-import{readFileSync as r}from'fs';process.stdout.write((''+r(0)).split`\n`.map(s=>[...s].reverse().join``).join`\n`)
+let s='';process.stdin.on('data',d=>s+=d).on('end',()=>process.stdout.write(s.split`\n`.map(l=>[...l].reverse().join``).join`\n`))
